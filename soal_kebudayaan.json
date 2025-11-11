@@ -1,0 +1,7 @@
+[
+  { "q": "Tari Saman berasal dari provinsi...", "a": "Aceh", "options": ["Aceh", "Sumatera Utara", "Riau", "Jambi"] },
+  { "q": "Alat musik Gondang berasal dari...", "a": "Sumatera Utara", "options": ["Riau", "Sumatera Utara", "Aceh", "Bengkulu"] },
+  { "q": "Monumen Nasional terletak di...", "a": "DKI Jakarta", "options": ["Bali", "Jawa Tengah", "DKI Jakarta", "Jawa Barat"] },
+  { "q": "Tari Kecak berasal dari...", "a": "Bali", "options": ["Jawa Timur", "Bali", "NTT", "NTB"] },
+  { "q": "Rumah Gadang adalah rumah adat dari...", "a": "Sumatera Barat", "options": ["Aceh", "Riau", "Sumatera Barat", "Jambi"] }
+]
